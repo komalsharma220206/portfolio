@@ -101,6 +101,7 @@ nav a:hover{color:var(--pink)}
 .win li::before{content:"♡";position:absolute;left:0;color:var(--hot)}
 .tags{display:flex;flex-wrap:wrap;gap:7px}
 .tags span{border:1px solid var(--line);background:#ff8fc114;color:var(--blush);border-radius:99px;padding:3px 11px;font-size:12.5px;font-weight:700}
+.win.wide{grid-column:1/-1}
 @media(max-width:760px){.projects{grid-template-columns:1fr}}
 </style>
 <section id="projects" class="wrap">
@@ -133,6 +134,13 @@ nav a:hover{color:var(--pink)}
         <p>A location-aware metro companion PWA that makes daily commuting smoother.</p>
         <ul><li>Journey reminders through web notifications</li><li>Uses geolocation and device sensors</li><li>Helps commuters avoid missing their destination</li></ul>
         <div class="tags"><span>React.js</span><span>Vite</span><span>Tailwind CSS</span><span>Node.js</span><span>Express.js</span><span>PostgreSQL</span><span>PWA</span></div></div>
+    </article>
+    <article class="win wide">
+      <div class="bar"><span>banawat.app</span><span aria-hidden="true">♡ ♡ ♡</span></div>
+      <div class="in"><h3>🧵 BANAWAT</h3><em>From the artisan's hands to the world.</em>
+        <p>A full-stack, AI-powered marketplace that connects rural and traditional Indian artisans with customers, boutique retailers and wholesale buyers.</p>
+        <ul><li>Three ways to list: photo AI with Gemini Vision, voice in 8 Indian languages, or a manual form</li><li>AI Product Studio with studio-style product photos, descriptions and multilingual translation</li><li>Fair pricing engine that shows a transparent cost breakdown and price range</li><li>Marketplace with search, filters, cart, wishlist and Razorpay test-mode checkout</li><li>Dashboards for artisans, wholesale retailers and admins</li></ul>
+        <div class="tags"><span>React</span><span>Vite</span><span>Tailwind CSS</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>Gemini API</span><span>Razorpay</span><span>Cloudinary</span><span>JWT</span></div></div>
     </article>
   </div>
 </section>
@@ -214,3 +222,4 @@ document.getElementById('copy').addEventListener('click',e=>{
 </script>
 </body>
 </html>
+
